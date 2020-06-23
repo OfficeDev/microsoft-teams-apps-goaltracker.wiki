@@ -1,4 +1,4 @@
-The app uses the following data store:
+The app uses the following data stores:
 
 **Azure Storage Account**
 - [Table] Stores personal goal details.
@@ -6,7 +6,6 @@ The app uses the following data store:
 - [Table] Stores personal goal note details.
 
 All these resources are created in your Azure subscription. None are hosted directly by Microsoft.
-# [](/wiki/Datastore#storage-account)Storage account
 
 ## PersonalGoalDetail table
 The **PersonalGoalDetail** table stores the personal goal details.
