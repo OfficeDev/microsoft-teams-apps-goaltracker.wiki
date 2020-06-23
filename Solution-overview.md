@@ -24,8 +24,7 @@ A tab in personal scope that shows the status of all goals and help in tracking 
 - Single Sign On experience is implemented in React application for seamless user authentication.
 
 **Azure table storage**  
-- Azure table storage is used to store post details and user configuration values. Details are provided in section  [Data stores](https://msteams-captain.visualstudio.com/xGrowth%20App%20Templates/_git/msteams-app-goodreads?path=%2FWiki%2FData-store.md&version=GBv-sals%2FDocumentation&_a=preview).
-//TODO Data store link.
+- Azure table storage is used to store post details and user configuration values. Details are provided in section  [Data stores](https://github.com/OfficeDev/microsoft-teams-app-goaltracker/wiki/Data-store).
 
 **Azure search service** 
 - Leaveraging querying and indexting capabilities of Azure search service for faster retrieval of posts as per user demand. It provides robust queries over indexed data which overcomes query limitation of table storage.
