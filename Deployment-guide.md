@@ -1,5 +1,3 @@
-
-
 **Prerequisites**
 
 To begin, you will need:  
@@ -12,7 +10,7 @@ To begin, you will need:
  - Azure search service
  - A copy of the Goal tracker app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-app-goaltracker)
  
-**Step 1: Register Azure Active Directory applications**
+## Step 1: Register Azure Active Directory applications
  - Open the Azure Active Directory panel in the Azure portal. If you are not in the correct tenant, click Switch directory to switch to the correct tenant. (For instruction on creating a tenant, see Access the portal and create a tenant.)
  - Open the App registrations panel.
  - In the App registrations panel, click New registration.
@@ -74,7 +72,7 @@ You now have an application registered in Microsoft Azure Active Directory.
 		- User.ReadAll
 	- Click on 'Grant admin consent' button
 
-**Step 2: Deploy to your Azure subscription**
+## Step 2: Deploy to your Azure subscription
 
  1. Click on the "Deploy to Azure" button below.
 
@@ -102,10 +100,9 @@ You now have an application registered in Microsoft Azure Active Directory.
 
     c. **Tenant ID**: The tenant ID above
 
-	d. **Personal bot discover tab entity id**: Personal bot discover tab entity id.
+    d. **Personal bot discover tab entity id**: Personal bot discover tab entity id.
         
 Make sure that the values are copied as-is, with no extra spaces. The template checks that GUIDs are exactly 36 characters.
-
 
 7. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
 8. Agree to the Azure terms and conditions by clicking on the check box "I agree to the terms and conditions stated above" located at the bottom of the page.
@@ -115,7 +112,7 @@ Make sure that the values are copied as-is, with no extra spaces. The template c
 - BotId - This is the Microsoft Application ID for the Goal tracker.
 - AppDomain - This is the base domain for the Goal tracker.
 
-**Step 3: Create the Teams app packages**
+## Step 3: Create the Teams app packages
 
 Create Teams app package:
 1. Open the Manifest\manifest.json file in a text editor.
@@ -126,14 +123,14 @@ Create Teams app package:
     - developer.termsOfUseUrl
 4. Replace <<botId>> placeholder to your Azure Active Directory application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
 5. Replace all <<azureFdUrl>> placeholders to AzureFD url crated during deployment. (e.g. https://goaltracker.azurefd.net)
-6. Replace <<appIdUrl>> with application Id url created in expose an API page in step 1.
+6. Replace <<appIdUrl>> with application Id URL created in expose an API page in step 1.
 5. In the "validDomains" section, replace the <<appDomain>> with your bot App Service's domain. This will be [BaseResourceName].azurewebsites.net. For example if you chose "Goal tracker" as the base name, change the placeholder to Goal tracker.azurewebsites.net.
 [[/Images/Manifest.png|manifest file]]
 6. Create a ZIP package with the manifest.json,color.png, and outline.png. The two image files are the icons for your app in Teams.
 - Name this package Goal tracker.zip.
 - Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
 
-**Step 4: Run the apps in Microsoft Teams**
+## Step 4: Run the apps in Microsoft Teams
 1. If your tenant has sideloading apps enabled, you can install your app by following the instructions [here](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/apps/apps-upload#load-your-package-into-teams)
 2. You can also upload it to your tenant's app catalog, so that it can be available for everyone in your tenant to install. See [here](https://docs.microsoft.com/en-us/microsoftteams/tenant-apps-catalog-teams)
 3. Install the end-user app (the Goal tracker-enduser.zip package) to your users.
