@@ -93,7 +93,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1. If you wish to change the app name, description, and icon from the defaults, modify the corresponding template parameters.
 
-> NOTE: If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](Custom-domain-option) first.
+   > NOTE: If you plan to use a custom domain name instead of relying on Azure Front Door, read the instructions [here](Custom-domain-option) first.
 
 1. Agree to the Azure terms and conditions by clicking on the check box "I agree to the terms and conditions stated above" located at the bottom of the page.
 
