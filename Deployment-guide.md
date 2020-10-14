@@ -184,19 +184,15 @@ This step covers the Teams application package creation for teams scope and make
 
 1. Change the `<<botId>>` placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
 
-1. Replace `<appbaseurl>` placeholder in configurationTabs.configurableUrl with the Azure front door URL created i.e.'https://[BaseResourceName].azurefd.net'. For example if you chose contoso-goaltracker then the appbaseurl will be https://contoso-goaltracker.azurefd.net. 
-  > note : please make sure to keep the URL path `/config-tab` as is. 
-
-1. In the "validDomains" section, replace the `<<appDomain>>` with your Bot App Service's domain. This will be `[BaseResourceName].azurefd.net`. For example if you chose "contosogoaltracker" as the base name, change the placeholder to `contosogoaltracker.azurefd.net`.
-  > note : please make sure to not add https:// in valid domains.
-
-1. In the "webApplicationInfo" section, replace the `<<botId>>` with Bot Client ID of the app created in Step 1. Also replace `api://<<applicationurl>>/<<botId>>` with following Application URI appended with bot client id. This will be as follows for example `api://contoso-goaltracker.azurefd.net/19c1102a-fffe-46c4-9a85-016bec13e0ab` where contoso-goaltracker is the base resource URL used under valid domains and configurable tabs and 19c1102a-fffe-46c4-9a85-016bec13e0ab is the bot client id. 
-
-1. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
-
-* Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.
+1. Replace `<appDomain>` placeholder in staticTabs.configurableUrl with the Azure front door URL created i.e.'https://[BaseResourceName].azurefd.net'. For example if you chose contoso-goaltracker then the appbaseurl will be https://contoso-goaltracker.azurefd.net. 
  
-    [[/Images/Manifest.png|manifest file]]
+1. In the "validDomains" section, replace the `<<appDomain>>` with your Bot App Service's domain. This will be `[BaseResourceName].azurefd.net`. For example if you chose "contosogoaltracker" as the base name, change the placeholder to `contosogoaltracker.azurefd.net`. Please ensure to not add https:// in valid domains.
+
+1. In the "webApplicationInfo" section, replace the `<<Azure AD client id>>` with Bot Client ID of the app created in Step 1. Also replace `api://<<applicationurl>>/<<botId>>` with following Application URI appended with bot client id. This will be as follows for example `api://contoso-goaltracker.azurefd.net/19c1102a-fffe-46c4-9a85-016bec13e0ab` where contoso-goaltracker is the base resource URL used under valid domains and configurable tabs and 19c1102a-fffe-46c4-9a85-016bec13e0ab is the bot client id. 
+
+1. Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams. Ensure that the 3 files are at the _top level_ of the ZIP package, with no nested folders.
+ 
+    [[/Images/Manifest.png|Create the Teams app packages]]
 
 ## Step 5: Run the apps in Microsoft Teams
 
